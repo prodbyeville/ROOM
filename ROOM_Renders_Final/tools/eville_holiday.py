@@ -273,7 +273,7 @@ def main():
     subprocess.run(ff + ["-i", f"{tmp}/b_%04d.png", "-c:v", "libx264", "-preset", "slow", "-crf", "22", "-tune", "grain",
                          "-pix_fmt", "yuv420p", "-movflags", "+faststart", os.path.join(a.out, "eville_holiday_black.mp4")], check=True)
     subprocess.run(ff + ["-i", f"{tmp}/a_%04d.png", "-c:v", "prores_ks", "-profile:v", "4444", "-pix_fmt", "yuva444p10le",
-                         "-vendor", "apl0", os.path.join(a.out, "eville_holiday_alpha.mov")], check=True)
+                         "-qscale:v", "10", "-vendor", "apl0", os.path.join(a.out, "eville_holiday_alpha.mov")], check=True)
     shutil.rmtree(tmp); print("done:", a.out)
 
 if __name__ == "__main__":
