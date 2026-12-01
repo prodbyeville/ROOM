@@ -1,0 +1,29 @@
+# Downloads
+
+Tap a link to download. On a phone, open it in the browser, not the GitHub app.
+
+## ROOM lower third (16:9, 6 s)
+- [On black, use Screen blend (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/06_Lower_Third/room_lower_third_black.mp4)
+- [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/06_Lower_Third/room_lower_third_alpha.mov)
+- [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/06_Lower_Third/room_lower_third_still.png)
+
+## Instagram avatar
+- [Avatar 1080x1080 (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/07_Avatar/avatar_1080.png)
+
+## ROOM announcement (no text)
+- [4:5 feed post (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/08_Announcement/announce_4x5.png)
+- [3:4 grid (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/08_Announcement/announce_3x4.png)
+
+## Black Friday Stories (9:16)
+| Story | Video (6 s loop) | Still |
+|---|---|---|
+| 01 Black Friday BF40 | [MP4](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/09_BF_Stories/01_black_friday_bf40.mp4) | [PNG](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/09_BF_Stories/01_black_friday_bf40.png) |
+| 02 Refund Drop | [MP4](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/09_BF_Stories/02_refund_drop.mp4) | [PNG](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/09_BF_Stories/02_refund_drop.png) |
+| 03 Build a Bundle | [MP4](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/09_BF_Stories/03_build_a_bundle.mp4) | [PNG](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/09_BF_Stories/03_build_a_bundle.png) |
+| 04 Cyber Monday Last Chance | [MP4](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/09_BF_Stories/04_cyber_monday_last_chance.mp4) | [PNG](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/09_BF_Stories/04_cyber_monday_last_chance.png) |
+| 05 Refund Drop Winners | [MP4](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/09_BF_Stories/05_refund_drop_winners.mp4) | [PNG](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/09_BF_Stories/05_refund_drop_winners.png) |
+
+## Eville Holiday pop-up (9:16, 5.5 s)
+- [On black, use Screen blend (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/10_Eville_Holiday/eville_holiday_black.mp4)
+- [Transparent (WebM)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/10_Eville_Holiday/eville_holiday_alpha.webm)
+- [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/10_Eville_Holiday/eville_holiday_still.png)
