@@ -18,6 +18,7 @@ The final video download is in [`../ROOM_Videos_Final/`](../ROOM_Videos_Final/) 
 | `07_Avatar/` | Instagram avatar: the (e) logo standing in a straight-on room (the ROOM mark's proportions), with the same glow and lighter grain. `avatar_check.png` shows it in circle crops at Instagram sizes. Rebuild with `python3 tools/avatar.py 00_Source/eville_logo_white.png`. |
 | `08_Announcement/` | Text-free Instagram post backgrounds: the empty straight-on room with a crimson back wall, glow and grain. `announce_4x5.png` (1080x1350 feed) and `announce_3x4.png` (1080x1440 grid). Rebuild with `python3 tools/announce.py`. |
 | `09_BF_Stories/` | Black Friday Instagram Stories (1080x1920), grainy style: BF40 40% off, the Refund Drop (3 orders refunded), Build a Bundle tiers. Copy taken from the live Shopify discounts and Omnisend BF emails. Rebuild with `python3 tools/stories.py`. |
+| `11_Lacuna_Lower_Third/` | Lacuna (analog lab bank) lower third in the cover's cold blue X-ray look: CRT cover reveal, typed mono label, flickering title, 154 SOUNDS pill, PRODBYEVILLE.COM. Rebuild with `python3 tools/lacuna_lower_third.py`. |
 | `tools/` | Scripts (see below). |
 
 ## Brand and look (keep consistent)

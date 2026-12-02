@@ -162,7 +162,8 @@ class Film:
         hal = Image.fromarray((np.clip(lum - 0.55, 0, 1) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(18))
         keep = 1 - 0.75 * self.solid[..., None] if self.solid is not None else 1
         img = img + (np.asarray(hal, np.float32) / 255)[..., None] * np.array([0.25, 0.42, 0.75]) * 0.7 * keep
-        img[..., 0] = np.roll(img[..., 0], 2, 1); img[..., 2] = np.roll(img[..., 2], -2, 1)
+        if full:   # colour fringe only on the black version; on alpha it tints thin text green
+            img[..., 0] = np.roll(img[..., 0], 1, 1); img[..., 2] = np.roll(img[..., 2], -1, 1)
         wx = 0.6 * math.sin(t * 7.3) + 0.4 * math.sin(t * 17.1); wy = 0.5 * math.sin(t * 5.9 + 1)
         im8 = Image.fromarray((np.clip(img, 0, 1) * 255).astype(np.uint8))
         img = np.asarray(im8.transform((W, H), Image.AFFINE, (1, 0, wx, 0, 1, wy), resample=Image.BILINEAR), np.float32) / 255

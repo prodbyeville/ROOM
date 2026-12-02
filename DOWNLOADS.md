@@ -27,3 +27,8 @@ Tap a link to download. On a phone, open it in the browser, not the GitHub app.
 - [On black, use Screen blend (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/10_Eville_Holiday/eville_holiday_black.mp4)
 - [Transparent (WebM)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/10_Eville_Holiday/eville_holiday_alpha.webm)
 - [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/10_Eville_Holiday/eville_holiday_still.png)
+
+## Lacuna lower third (16:9, 6 s)
+- [On black, use Screen blend (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/11_Lacuna_Lower_Third/lacuna_lower_third_black.mp4)
+- [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/11_Lacuna_Lower_Third/lacuna_lower_third_alpha.mov)
+- [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/11_Lacuna_Lower_Third/lacuna_lower_third_still.png)
