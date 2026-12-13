@@ -37,3 +37,8 @@ Tap a link to download. On a phone, open it in the browser, not the GitHub app.
 - [On black, use Screen blend (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/12_Subscribe/subscribe_black.mp4)
 - [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/12_Subscribe/subscribe_alpha.mov)
 - [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/12_Subscribe/subscribe_still.png)
+
+## WARP countdown lower third (16:9, 9.5 s)
+- [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/13_Warp_Lower_Third/warp_black.mp4)
+- [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/13_Warp_Lower_Third/warp_alpha.mov)
+- [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/13_Warp_Lower_Third/warp_still.png)
