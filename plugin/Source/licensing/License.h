@@ -55,10 +55,25 @@ public:
     bool isActivated() const noexcept { return activated.load (std::memory_order_relaxed); }
     juce::String licensedEmail() const { return current.email; }
 
-    // This computer's id as the server sees it: a hash of the OS's device id (not the id itself).
+    // This computer's id as the server sees it: a hash of the OS's hardware id (on a Mac the
+    // IOPlatformUUID, on Windows the machine's id), never the id itself. It used to include the
+    // computer's name too, but on a Mac that's the network hostname, which changes from one
+    // Wi-Fi network (or VPN, or router) to the next. Every change made ROOM ask to sign in again
+    // and used up another of the three computers on the same Mac. Now it's the hardware alone.
     static juce::String machineId()
     {
-        const auto raw = juce::SystemStats::getUniqueDeviceID() + "|" + juce::SystemStats::getComputerName();
+        const auto device = juce::SystemStats::getUniqueDeviceID();
+        if (device.isEmpty())
+            return legacyMachineId (juce::SystemStats::getComputerName());   // no hardware id: the old way
+        return juce::SHA256 (("warp-machine-v2|" + device).toUTF8()).toHexString().substring (0, 32);
+    }
+
+    // The id ROOM 1.0 used: hardware id + computer name. Licenses signed for it keep working on the
+    // same hardware as long as the name is the one it was activated with (saved in license.host)
+    // or the current one.
+    static juce::String legacyMachineId (const juce::String& computerName)
+    {
+        const auto raw = juce::SystemStats::getUniqueDeviceID() + "|" + computerName;
         return juce::SHA256 (("warp-machine|" + raw).toUTF8()).toHexString().substring (0, 32);
     }
 
@@ -91,7 +106,7 @@ public:
         auto body = new juce::DynamicObject();
         body->setProperty ("email", current.email);
         body->setProperty ("key", current.key);
-        body->setProperty ("machineId", machineId());
+        body->setProperty ("machineId", current.machineId.isNotEmpty() ? current.machineId : machineId());
         body->setProperty ("product", product);
         post ("/deactivate", juce::var (body), [this, done] (const juce::var& reply, const juce::String& networkError)
         {
@@ -105,8 +120,20 @@ public:
     // Checks a license against the compiled-in public key and this computer (for tests too).
     static bool isValid (const LicenseCrypto::License& l, const juce::String& publicKey = currentPublicKey())
     {
-        return l.product == product && l.machineId == machineId()
+        return l.product == product && isThisComputer (l.machineId)
             && LicenseCrypto::verify (LicenseCrypto::payload (l), l.signature, publicKey);
+    }
+
+    // Is this id this computer's: the hardware id, or (for 1.0 licenses) the hardware id with the
+    // computer name it was activated under or the current one.
+    static bool isThisComputer (const juce::String& id)
+    {
+        if (id.isEmpty())
+            return false;
+        if (id == machineId() || id == legacyMachineId (juce::SystemStats::getComputerName()))
+            return true;
+        const auto savedName = hostFile().loadFileAsString().trim();
+        return savedName.isNotEmpty() && id == legacyMachineId (savedName);
     }
 
     //==========================================================================
@@ -130,12 +157,26 @@ private:
     }
     static juce::File licenseFile() { return folder().getChildFile ("license.json"); }
     static juce::File checkedFile() { return folder().getChildFile ("license.checked"); }
+    static juce::File hostFile()    { return folder().getChildFile ("license.host"); }
+
+    // A 1.0 license that matches under today's computer name: remember that name, so it still
+    // opens when the Mac's hostname changes with the network.
+    static void rememberHostFor (const LicenseCrypto::License& l)
+    {
+        const auto name = juce::SystemStats::getComputerName();
+        if (l.machineId != machineId() && l.machineId == legacyMachineId (name))
+        {
+            folder().createDirectory();
+            hostFile().replaceWithText (name);
+        }
+    }
 
     void load()
     {
         const auto license = LicenseCrypto::fromVar (juce::JSON::parse (licenseFile().loadFileAsString()));
         if (isValid (license))
         {
+            rememberHostFor (license);
             current = license;
             activated = true;
         }
@@ -146,6 +187,7 @@ private:
         if (! isValid (license))
             return false;
         folder().createDirectory();
+        rememberHostFor (license);
         licenseFile().replaceWithText (juce::JSON::toString (LicenseCrypto::toVar (license)));
         checkedFile().replaceWithText (juce::String (juce::Time::currentTimeMillis()));
         current = license;
@@ -158,6 +200,7 @@ private:
     {
         licenseFile().deleteFile();
         checkedFile().deleteFile();
+        hostFile().deleteFile();
         current = {};
         activated = false;
         sendChangeMessage();
@@ -174,7 +217,7 @@ private:
         auto body = new juce::DynamicObject();
         body->setProperty ("email", current.email);
         body->setProperty ("key", current.key);
-        body->setProperty ("machineId", machineId());
+        body->setProperty ("machineId", current.machineId.isNotEmpty() ? current.machineId : machineId());
         body->setProperty ("product", product);
         post ("/validate", juce::var (body), [this] (const juce::var& reply, const juce::String& networkError)
         {
