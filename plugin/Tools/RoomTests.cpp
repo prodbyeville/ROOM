@@ -1484,6 +1484,22 @@ namespace
         check (! LicenseManager::isValid ({}), "an empty license is rejected");
         check (! LicenseManager::isValid (makeLicense(), LicensePublicKey::key), "the real public key doesn't take test signatures");
 
+        // --- the Mac's hostname changing with the network doesn't log you out ---
+        check (LicenseManager::machineId() != LicenseManager::legacyMachineId (juce::SystemStats::getComputerName()),
+               "the computer id no longer includes the computer name");
+        check (LicenseManager::isValid (makeLicense ("room", LicenseManager::legacyMachineId (juce::SystemStats::getComputerName()))),
+               "a 1.0 license (id with today's computer name) still opens");
+        {
+            const auto oldName = makeLicense ("room", LicenseManager::legacyMachineId ("Old-Wifi-Hostname"));
+            const auto hostFile = folder.getChildFile ("license.host");
+            hostFile.deleteFile();
+            check (! LicenseManager::isValid (oldName), "a 1.0 license from another name isn't accepted blind");
+            folder.createDirectory();
+            hostFile.replaceWithText ("Old-Wifi-Hostname");
+            check (LicenseManager::isValid (oldName), "a 1.0 license opens after the hostname changes, using the name it was activated under");
+            hostFile.deleteFile();
+        }
+
         // --- the manager and open sessions ---
         RoomAudioProcessor::enforceLicense = true;
         {
