@@ -66,12 +66,14 @@ jobs:
           # latest green build on main; the installer's file name still has to match
           # the version below, so an older version can't slip through.
           find_run () {
+            # Filters on the run list here, not with GitHub's ?status=success search: that
+            # search can lag a finished run by a long time (1.0.3's Mac build was missed).
             local id
-            id=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow "$1" --commit "$GITHUB_SHA" \
-                   --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+            id=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$1/runs?head_sha=$GITHUB_SHA&per_page=30" \
+                   --jq '[.workflow_runs[] | select(.conclusion == "success")][0].id // empty')
             if [ -z "$id" ]; then
-              id=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow "$1" --branch main \
-                     --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+              id=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$1/runs?branch=main&per_page=50" \
+                     --jq '[.workflow_runs[] | select(.conclusion == "success")][0].id // empty')
               [ -n "$id" ] && echo "::warning::No green $1 for $GITHUB_SHA: using the latest green one on main (run $id)." >&2
             fi
             echo "$id"
