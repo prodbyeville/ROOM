@@ -50,7 +50,37 @@ Tap a link to download. On a phone, open it in the browser, not the GitHub app.
 - [Still, transparent (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/14_Warp_Get_Now/warp_get_now_still.png)
 
 ## The Art of Texture: chapter titles (16:9, 4.5 s each)
-### 01 Layer and Effect
+### 01 Delay Automation Texture
 - [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_01_alpha.mov)
 - [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_01_black.mp4)
 - [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_01_still.png)
+
+### 02 Layer and Effect
+- [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_02_alpha.mov)
+- [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_02_black.mp4)
+- [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_02_still.png)
+
+### 03 Melodyne Texture Loop
+- [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_03_alpha.mov)
+- [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_03_black.mp4)
+- [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_03_still.png)
+
+### 04 Variations of One Shots
+- [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_04_alpha.mov)
+- [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_04_black.mp4)
+- [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_04_still.png)
+
+### 05 Record Speakers / Re-Mic
+- [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_05_alpha.mov)
+- [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_05_black.mp4)
+- [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_05_still.png)
+
+### 06 The OG Method
+- [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_06_alpha.mov)
+- [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_06_black.mp4)
+- [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_06_still.png)
+
+### 07 Best Plugins for Texture
+- [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_07_alpha.mov)
+- [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_07_black.mp4)
+- [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_07_still.png)
