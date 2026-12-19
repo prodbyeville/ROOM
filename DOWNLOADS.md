@@ -48,3 +48,9 @@ Tap a link to download. On a phone, open it in the browser, not the GitHub app.
 - [Transparent, WebM (smaller, for web/CapCut)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/14_Warp_Get_Now/warp_get_now_alpha.webm)
 - [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/14_Warp_Get_Now/warp_get_now_black.mp4)
 - [Still, transparent (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/14_Warp_Get_Now/warp_get_now_still.png)
+
+## The Art of Texture: chapter titles (16:9, 4.5 s each)
+### 01 Layer and Effect
+- [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_01_alpha.mov)
+- [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_01_black.mp4)
+- [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/15_Art_Of_Texture_Titles/aot_01_still.png)

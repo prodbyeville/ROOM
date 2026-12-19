@@ -22,6 +22,7 @@ The final video download is in [`../ROOM_Videos_Final/`](../ROOM_Videos_Final/) 
 | `12_Subscribe/` | Subscribe-to-Eville lower third: profile photo with a red ring, Eville bar, SUBSCRIBE button clicked by a cursor, SUBSCRIBED + bell. Rebuild with `python3 tools/subscribe.py`. |
 | `13_Warp_Lower_Third/` | WARP "free until Dec 20" lower third: logo pop, wordmark warps into a countdown panel (DAYS/HRS/MIN/SEC cards) that rolls 07:00:00:00 to 06:23:59:59. Rebuild with `python3 tools/warp_lower_third.py`. |
 | `14_Warp_Get_Now/` | WARP "GET WARP NOW" lower third, faux-3D: icon flips in as a lime coin, lime slab hinges down, module cards fan up behind it, PRODBYEVILLE.COM tab slides out. Transparent. Rebuild with `python3 tools/warp_get_now.py`. |
+| `15_Art_Of_Texture_Titles/` | The Art of Texture chapter title reveals: lime number, distressed off-white title, rule, THE ART OF TEXTURE. Transparent. Rebuild with `python3 tools/aot_titles.py N` (or `--all`). |
 | `tools/` | Scripts (see below). |
 
 ## Brand and look (keep consistent)
