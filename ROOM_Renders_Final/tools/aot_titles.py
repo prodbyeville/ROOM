@@ -20,12 +20,13 @@ FD = os.path.join(REPO, "plugin/Resources/Ui")
 W, H, FPS, DUR, SS = 1920, 1080, 24, 4.5, 2
 
 CHAPTERS = [
-    "Layer and Effect",
     "Delay Automation Texture",
+    "Layer and Effect",
     "Melodyne Texture Loop",
     "Variations of One Shots",
     "Record Speakers / Re-Mic",
     "The OG Method",
+    "Best Plugins for Texture",
 ]
 LIME = (200, 255, 30); TEXT = (244, 243, 239); GREY = (170, 170, 164)
 
