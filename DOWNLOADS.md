@@ -42,3 +42,9 @@ Tap a link to download. On a phone, open it in the browser, not the GitHub app.
 - [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/13_Warp_Lower_Third/warp_black.mp4)
 - [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/13_Warp_Lower_Third/warp_alpha.mov)
 - [Still (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/13_Warp_Lower_Third/warp_still.png)
+
+## WARP "Get WARP Now" lower third (16:9, 7 s)
+- [Transparent, ProRes 4444 (MOV)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/14_Warp_Get_Now/warp_get_now_alpha.mov)
+- [Transparent, WebM (smaller, for web/CapCut)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/14_Warp_Get_Now/warp_get_now_alpha.webm)
+- [On black (MP4)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/14_Warp_Get_Now/warp_get_now_black.mp4)
+- [Still, transparent (PNG)](https://github.com/prodbyeville/ROOM/raw/claude/fervent-dijkstra-ifknev/ROOM_Renders_Final/14_Warp_Get_Now/warp_get_now_still.png)
